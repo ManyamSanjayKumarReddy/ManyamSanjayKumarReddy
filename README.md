@@ -9,46 +9,36 @@
 [![X](https://img.shields.io/badge/X-@Sanjay__manyam-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Sanjay_manyam)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-manyamsanjaykumarreddy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manyamsanjaykumarreddy/)
 [![Email](https://img.shields.io/badge/Email-entrepreneur.sanju@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:entrepreneur.sanju@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-momsloving__son.sanju-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/momsloving_son.sanju)
 
 </div>
 
 ---
 
-## 👋 Short bio
+## About
 
-I'm a software developer from Kadapa who likes making AI systems practical to run. I build Python and Spring Boot backends, and lately I've been focused on how large language models are *served*: GPUs, scheduling, and what it takes to run them reliably. I'm also learning Data Science, and I'm an introvert who would rather ship something than talk about it.
-
----
-
-## ⭐ Featured work
-
-### 🌙 [Wakeful (llm-manager)](https://github.com/ManyamSanjayKumarReddy/llm-manager)
-> **Models that wake when you call.**
-
-A wake-on-demand router that lets several LLMs share the same GPUs. It puts one OpenAI-compatible endpoint in front of your vLLM containers. Idle models sleep by moving their weights to CPU memory, and wake in about a second when a request arrives.
-
-- **Sleep/wake scheduling.** Models that share a GPU never run awake together, and requests for a sleeping model wait their turn.
-- **Priorities and idle timers** per model, with optional preemption.
-- **Crash recovery** that restarts failed containers, with webhook alerts.
-- **Dashboard** for models, users, API keys, scheduling and history.
-- **Hashed, rate-limited API keys** restricted to a list of models.
-- **Read-only MCP server** so AI assistants can check model and server status.
-- **Optional GPU agent** that connects outward over WebSocket, so the GPU server opens no inbound ports.
-- **"Will it fit?" page** that estimates whether a Hugging Face model fits a server.
-
-`Python` `FastAPI` `PostgreSQL` `React` `TypeScript` `vLLM` `Docker`
-
-### 🔥 [Ember: the book](https://github.com/ManyamSanjayKumarReddy/ember-book)
-> **Building an LLM Inference Engine from Scratch.**
-
-A book that tells the story of building the Ember inference engine, with chapters added over time. It's free to read after signing in with GitHub. Live at **[ember-book-plum.vercel.app](https://ember-book-plum.vercel.app)**.
-
-`Next.js` `TypeScript` `PostgreSQL` `Vercel`
+Software developer focused on LLM infrastructure, backend systems and cloud. I build Python and Spring Boot services, with a current focus on how large language models are served: GPU scheduling, reliability and operations.
 
 ---
 
-## 🧪 More projects
+## Featured work
+
+### [Ember](https://ember.theskilledguru.com/)
+**Building an LLM inference engine from scratch.**
+
+A book documenting the design and implementation of the Ember inference engine, with chapters published progressively. Read it at [ember.theskilledguru.com](https://ember.theskilledguru.com/). Source: [ember-book](https://github.com/ManyamSanjayKumarReddy/ember-book).
+
+`Next.js` `TypeScript` `PostgreSQL`
+
+### [Wakeful](https://github.com/ManyamSanjayKumarReddy/llm-manager)
+**Models that wake when you call.**
+
+A wake-on-demand router that lets multiple LLMs share the same GPUs behind a single OpenAI-compatible endpoint. Idle models sleep by moving weights to CPU memory and wake in about a second on request.
+
+`Python` `FastAPI` `PostgreSQL` `React` `vLLM` `Docker`
+
+---
+
+## More projects
 
 | Project | What it is |
 |---|---|
@@ -63,7 +53,7 @@ All repositories: [github.com/ManyamSanjayKumarReddy](https://github.com/ManyamS
 
 ---
 
-## 🧰 Tech
+## Tech
 
 <div align="center">
 
@@ -78,14 +68,5 @@ All repositories: [github.com/ManyamSanjayKumarReddy](https://github.com/ManyamS
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ManyamSanjayKumarReddy&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=ManyamSanjayKumarReddy&layout=compact&hide_border=true)
 
 </div>
